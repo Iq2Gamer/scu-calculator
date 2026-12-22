@@ -1,84 +1,154 @@
 {
-"updated": "old built-in list",
+"updated": "2026-12-22",
 "ships": [
 {
-"name": "Origin 100i",
-"scu": 2.0,
-"max": 32
-},
-{
-"name": "Origin 125a",
-"scu": 2.0,
-"max": 32
-},
-{
-"name": "Origin 135c",
-"scu": 6.0,
-"max": 32
-},
-{
-"name": "Origin 300i",
+"name": "Aegis Avenger Titan",
 "scu": 8.0,
-"max": 32
+"max": 4
 },
 {
-"name": "Origin 315p",
-"scu": 12.0,
-"max": 32
+"name": "Aegis Avenger Titan Renegade",
+"scu": 8.0,
+"max": 4
 },
 {
-"name": "Origin 325a",
-"scu": 4.0,
-"max": 32
-},
-{
-"name": "Origin 350r",
-"scu": 4.0,
-"max": 32
-},
-{
-"name": "Origin 400i",
-"scu": 42.0,
-"max": 32
-},
-{
-"name": "Origin 600i Executive Edition",
+"name": "Aegis Hammerhead",
 "scu": 40.0,
+"max": 16
+},
+{
+"name": "Aegis Hammerhead Best In Show Edition",
+"scu": 40.0,
+"max": 16
+},
+{
+"name": "Aegis Idris-M",
+"scu": 1326.0,
+"max": 16
+},
+{
+"name": "Aegis Idris-P",
+"scu": 1374.0,
 "max": 32
 },
 {
-"name": "Origin 600i Explorer",
-"scu": 44.0,
+"name": "Aegis Nautilus",
+"scu": 64.0,
 "max": 32
 },
 {
-"name": "Origin 600i Touring",
-"scu": 20.0,
+"name": "Aegis Nautilus Solstice Edition",
+"scu": 64.0,
 "max": 32
 },
 {
-"name": "Origin 890 Jump",
-"scu": 388.0,
+"name": "Aegis Reclaimer",
+"scu": 420.0,
+"max": 24
+},
+{
+"name": "Aegis Reclaimer Best In Show Edition",
+"scu": 180.0,
+"max": 24
+},
+{
+"name": "Aegis Redeemer",
+"scu": 2.0,
+"max": 1
+},
+{
+"name": "Aegis Retaliator",
+"scu": 74.0,
 "max": 32
 },
 {
-"name": "Crusader A2 Hercules Starlifter",
-"scu": 234.0,
+"name": "Aegis Retaliator Bomber",
+"scu": 74.0,
 "max": 32
 },
 {
-"name": "RSI Apollo Medivac",
-"scu": 28.0,
+"name": "Aegis Retaliator Cargo Module - Bow",
+"scu": 38.0,
+"max": 24
+},
+{
+"name": "Aegis Retaliator Cargo Module - Stern",
+"scu": 36.0,
+"max": 16
+},
+{
+"name": "Aegis Tiburon",
+"scu": 64.0,
 "max": 32
 },
 {
-"name": "RSI Apollo Triage",
-"scu": 28.0,
+"name": "Aegis Vulcan",
+"scu": 12.0,
 "max": 32
 },
 {
 "name": "Anvil Asgard",
 "scu": 180.0,
+"max": 32
+},
+{
+"name": "Anvil C8 Pisces",
+"scu": 4.0,
+"max": 2
+},
+{
+"name": "Anvil C8X Pisces Expedition",
+"scu": 4.0,
+"max": 2
+},
+{
+"name": "Anvil Carrack",
+"scu": 456.0,
+"max": 16
+},
+{
+"name": "Anvil Carrack Expedition",
+"scu": 456.0,
+"max": 16
+},
+{
+"name": "Anvil Crucible",
+"scu": 240.0,
+"max": 32
+},
+{
+"name": "Anvil F7C Hornet Mk II",
+"scu": 2.0,
+"max": 2
+},
+{
+"name": "Anvil Liberator",
+"scu": 400.0,
+"max": 32
+},
+{
+"name": "Anvil Odin",
+"scu": 6000.0,
+"max": 32
+},
+{
+"name": "Anvil Paladin",
+"scu": 4.0,
+"max": 32
+},
+{
+"name": "Anvil Valkyrie",
+"scu": 90.0,
+"max": 4
+},
+{
+"name": "Anvil Valkyrie Liberator Edition",
+"scu": 30.0,
+"max": 4
+},
+{
+"name": "Argo ATLS GEO",
+"scu": 0.8,
 "max": 32
 },
 {
@@ -102,38 +172,83 @@
 "max": 32
 },
 {
-"name": "RSI Aurora CL",
-"scu": 6.0,
+"name": "Argo CSV-FM",
+"scu": 4.0,
 "max": 32
 },
 {
-"name": "RSI Aurora ES",
-"scu": 3.0,
+"name": "Argo CSV-SM",
+"scu": 4.0,
+"max": 4
+},
+{
+"name": "Argo MOLE",
+"scu": 32.0,
 "max": 32
 },
 {
-"name": "RSI Aurora LN",
-"scu": 3.0,
+"name": "Argo MOLE Carbon Edition",
+"scu": 96.0,
 "max": 32
 },
 {
-"name": "RSI Aurora LX",
-"scu": 3.0,
+"name": "Argo MOLE Talus Edition",
+"scu": 96.0,
 "max": 32
 },
 {
-"name": "RSI Aurora MR",
-"scu": 3.0,
+"name": "Argo MOTH",
+"scu": 224.0,
 "max": 32
 },
 {
-"name": "Aegis Avenger Titan",
-"scu": 8.0,
+"name": "Argo MPUV Cargo",
+"scu": 2.0,
+"max": 2
+},
+{
+"name": "Argo MPUV Tractor",
+"scu": 16.0,
+"max": 16
+},
+{
+"name": "Argo RAFT",
+"scu": 192.0,
 "max": 32
 },
 {
-"name": "Aegis Avenger Titan Renegade",
-"scu": 8.0,
+"name": "Argo SRV",
+"scu": 12.0,
+"max": 4
+},
+{
+"name": "Banu Merchantman",
+"scu": 2880.0,
+"max": 32
+},
+{
+"name": "C.O. Mustang Alpha",
+"scu": 4.0,
+"max": 2
+},
+{
+"name": "C.O. Mustang Alpha Vindicator",
+"scu": 4.0,
+"max": 2
+},
+{
+"name": "C.O. Nomad",
+"scu": 24.0,
+"max": 16
+},
+{
+"name": "C.O. Pioneer",
+"scu": 1000.0,
+"max": 32
+},
+{
+"name": "Crusader A2 Hercules Starlifter",
+"scu": 234.0,
 "max": 32
 },
 {
@@ -147,253 +262,103 @@
 "max": 32
 },
 {
-"name": "Anvil C8 Pisces",
-"scu": 4.0,
-"max": 32
-},
-{
-"name": "Anvil C8X Pisces Expedition",
-"scu": 4.0,
-"max": 32
-},
-{
-"name": "Anvil Carrack",
-"scu": 456.0,
-"max": 32
-},
-{
-"name": "Anvil Carrack Expedition",
-"scu": 456.0,
-"max": 32
-},
-{
-"name": "Drake Caterpillar",
-"scu": 576.0,
-"max": 32
-},
-{
-"name": "Drake Caterpillar Best In Show Edition",
-"scu": 576.0,
-"max": 32
-},
-{
-"name": "Drake Caterpillar Pirate Edition",
-"scu": 576.0,
-"max": 32
-},
-{
-"name": "RSI Constellation Andromeda",
-"scu": 96.0,
-"max": 32
-},
-{
-"name": "RSI Constellation Aquila",
-"scu": 96.0,
-"max": 32
-},
-{
-"name": "RSI Constellation Phoenix",
-"scu": 80.0,
-"max": 32
-},
-{
-"name": "RSI Constellation Phoenix Emerald",
-"scu": 80.0,
-"max": 32
-},
-{
-"name": "RSI Constellation Taurus",
-"scu": 174.0,
-"max": 32
-},
-{
-"name": "Drake Corsair",
-"scu": 72.0,
-"max": 32
-},
-{
-"name": "Anvil Crucible",
-"scu": 240.0,
-"max": 32
-},
-{
-"name": "Argo CSV-FM",
-"scu": 4.0,
-"max": 32
-},
-{
-"name": "Argo CSV-SM",
-"scu": 4.0,
-"max": 32
-},
-{
-"name": "Drake Cutlass Black",
-"scu": 46.0,
-"max": 32
-},
-{
-"name": "Drake Cutlass Black Best In Show Edition",
-"scu": 46.0,
-"max": 32
-},
-{
-"name": "Drake Cutlass Blue",
-"scu": 12.0,
-"max": 32
-},
-{
-"name": "Drake Cutlass Red",
-"scu": 12.0,
-"max": 32
-},
-{
-"name": "Drake Cutlass Red",
-"scu": 0.0,
-"max": 32
-},
-{
-"name": "Drake Cutter",
-"scu": 4.0,
-"max": 32
-},
-{
-"name": "Drake Cutter Rambler",
-"scu": 2.0,
-"max": 32
-},
-{
-"name": "Drake Cutter Scout",
-"scu": 2.0,
-"max": 32
-},
-{
-"name": "Tumbril Cyclone",
-"scu": 1.0,
-"max": 32
-},
-{
-"name": "MISC Endeavor",
-"scu": 500.0,
-"max": 32
-},
-{
-"name": "MISC Expanse",
-"scu": 128.0,
-"max": 32
-},
-{
-"name": "Anvil F7C Hornet Mk I",
-"scu": 2.0,
-"max": 32
-},
-{
-"name": "F7C Hornet Wildfire Mk I",
-"scu": 2.0,
-"max": 32
-},
-{
-"name": "MISC Fortune",
-"scu": 12.0,
-"max": 32
-},
-{
-"name": "MISC Freelancer",
-"scu": 66.0,
-"max": 32
-},
-{
-"name": "MISC Freelancer DUR",
-"scu": 36.0,
-"max": 32
-},
-{
-"name": "MISC Freelancer MAX",
-"scu": 120.0,
-"max": 32
-},
-{
-"name": "MISC Freelancer MIS",
-"scu": 36.0,
-"max": 32
-},
-{
-"name": "Origin G12",
-"scu": 2.0,
-"max": 32
-},
-{
-"name": "RSI Galaxy",
-"scu": 64.0,
-"max": 32
-},
-{
 "name": "Crusader Genesis Starliner",
 "scu": 300.0,
 "max": 32
 },
 {
-"name": "AegisHammerhead",
-"scu": 40.0,
+"name": "Crusader Intrepid",
+"scu": 8.0,
+"max": 2
+},
+{
+"name": "Crusader M2 Hercules Starlifter",
+"scu": 522.0,
 "max": 32
 },
 {
-"name": "Aegis Hammerhead Best In Show Edition",
-"scu": 40.0,
+"name": "Crusader Mercury Star Runner",
+"scu": 114.0,
+"max": 24
+},
+{
+"name": "Drake Caterpillar",
+"scu": 576.0,
+"max": 24
+},
+{
+"name": "Drake Caterpillar Best In Show Edition",
+"scu": 576.0,
+"max": 24
+},
+{
+"name": "Drake Caterpillar Pirate Edition",
+"scu": 576.0,
+"max": 24
+},
+{
+"name": "Drake Clipper",
+"scu": 12.0,
 "max": 32
 },
 {
-"name": "MISC Hull A",
+"name": "Drake Corsair",
+"scu": 72.0,
+"max": 24
+},
+{
+"name": "Drake Cutlass Black",
+"scu": 46.0,
+"max": 16
+},
+{
+"name": "Drake Cutlass Black Best In Show Edition",
+"scu": 46.0,
+"max": 16
+},
+{
+"name": "Drake Cutlass Blue",
+"scu": 12.0,
+"max": 2
+},
+{
+"name": "Drake Cutlass Red",
+"scu": 12.0,
+"max": 2
+},
+{
+"name": "Drake Cutter",
+"scu": 4.0,
+"max": 1
+},
+{
+"name": "Drake Cutter Rambler",
+"scu": 2.0,
+"max": 1
+},
+{
+"name": "Drake Cutter Scout",
+"scu": 2.0,
+"max": 1
+},
+{
+"name": "Drake Golem",
+"scu": 32.0,
+"max": 32
+},
+{
+"name": "Drake Golem Ox",
 "scu": 64.0,
 "max": 32
 },
 {
-"name": "MISC Hull B",
-"scu": 384.0,
-"max": 32
-},
-{
-"name": "MISC Hull C",
-"scu": 4608.0,
-"max": 32
-},
-{
-"name": "MISC Hull D",
-"scu": 20736.0,
-"max": 32
-},
-{
-"name": "MISC Hull E",
-"scu": 98304.0,
-"max": 32
-},
-{
-"name": "Aegis Idris-M",
-"scu": 1168.0,
-"max": 32
-},
-{
-"name": "Aegis Idris-P",
-"scu": 1374.0,
-"max": 32
-},
-{
-"name": "Crusader Intrepid",
-"scu": 8.0,
-"max": 32
-},
-{
 "name": "Drake Ironclad",
-"scu": 1536.0,
+"scu": 2200.0,
 "max": 32
 },
 {
 "name": "Drake Ironclad Assault",
-"scu": 1152.0,
-"max": 32
-},
-{
-"name": "Aegis Javelin",
-"scu": 5400.0,
+"scu": 1440.0,
 "max": 32
 },
 {
@@ -407,68 +372,108 @@
 "max": 32
 },
 {
-"name": "Anvil Liberator",
-"scu": 400.0,
-"max": 32
-},
-{
-"name": "Crusader M2 Hercules Starlifter",
-"scu": 522.0,
-"max": 32
-},
-{
-"name": "Banu Merchantman",
-"scu": 2880.0,
-"max": 32
-},
-{
-"name": "Crusader Mercury Star Runner",
-"scu": 114.0,
-"max": 32
-},
-{
-"name": "Argo MPUV Cargo",
-"scu": 2.0,
-"max": 32
-},
-{
-"name": "Argo MPUV Tractor",
-"scu": 16.0,
-"max": 32
-},
-{
-"name": "Greycat MTC",
-"scu": 1.0,
-"max": 32
-},
-{
 "name": "Drake MULE",
 "scu": 2.0,
+"max": 1
+},
+{
+"name": "Drake Vulture",
+"scu": 12.0,
+"max": 8
+},
+{
+"name": "Esperia Prowler Utility",
+"scu": 32.0,
 "max": 32
 },
 {
-"name": "C.O. Mustang Alpha",
-"scu": 4.0,
+"name": "Gatac Hy\u016bn",
+"scu": 32.0,
+"max": 8
+},
+{
+"name": "Gatac Railen",
+"scu": 640.0,
 "max": 32
 },
 {
-"name": "C.O. Mustang Alpha Vindicator",
-"scu": 4.0,
+"name": "Gatac Syulen",
+"scu": 6.0,
+"max": 1
+},
+{
+"name": "Gatac Tyilui",
+"scu": 96.0,
+"max": 24
+},
+{
+"name": "Grey's Market Shiv",
+"scu": 32.0,
 "max": 32
 },
 {
-"name": "Aegis Nautilus",
+"name": "Greycat UTV",
+"scu": 1.0,
+"max": 1
+},
+{
+"name": "MISC Endeavor",
+"scu": 500.0,
+"max": 32
+},
+{
+"name": "MISC Expanse",
+"scu": 128.0,
+"max": 32
+},
+{
+"name": "MISC Fortune",
+"scu": 16.0,
+"max": 4
+},
+{
+"name": "MISC Freelancer",
+"scu": 66.0,
+"max": 32
+},
+{
+"name": "MISC Freelancer DUR",
+"scu": 36.0,
+"max": 16
+},
+{
+"name": "MISC Freelancer MAX",
+"scu": 120.0,
+"max": 32
+},
+{
+"name": "MISC Freelancer MIS",
+"scu": 36.0,
+"max": 16
+},
+{
+"name": "MISC Hull A",
 "scu": 64.0,
+"max": 16
+},
+{
+"name": "MISC Hull B",
+"scu": 512.0,
 "max": 32
 },
 {
-"name": "Aegis Nautilus Solstice Edition",
-"scu": 64.0,
+"name": "MISC Hull C",
+"scu": 4608.0,
 "max": 32
 },
 {
-"name": "C.O. Nomad",
-"scu": 24.0,
+"name": "MISC Hull D",
+"scu": 6912.0,
+"max": 32
+},
+{
+"name": "MISC Hull E",
+"scu": 12288.0,
 "max": 32
 },
 {
@@ -477,99 +482,24 @@
 "max": 32
 },
 {
-"name": "RSI Perseus",
-"scu": 50.0,
-"max": 32
-},
-{
-"name": "C.O. Pioneer",
-"scu": 1000.0,
-"max": 32
-},
-{
-"name": "RSI Polaris",
-"scu": 576.0,
-"max": 32
-},
-{
-"name": "Esperia Prowler Utility",
-"scu": 32.0,
-"max": 32
-},
-{
-"name": "Argo RAFT",
-"scu": 192.0,
-"max": 32
-},
-{
-"name": "Gatac Railen",
-"scu": 320.0,
-"max": 32
-},
-{
-"name": "Aegis Reclaimer",
-"scu": 420.0,
-"max": 32
-},
-{
-"name": "Reclaimer Best In Show Edition",
-"scu": 420.0,
-"max": 32
-},
-{
-"name": "Aegis Redeemer",
-"scu": 2.0,
-"max": 32
-},
-{
 "name": "MISC Reliant Kore",
 "scu": 6.0,
-"max": 32
-},
-{
-"name": "MISC Reliant Sen",
-"scu": 2.0,
-"max": 32
+"max": 2
 },
 {
 "name": "MISC Reliant Tana",
 "scu": 1.0,
-"max": 32
-},
-{
-"name": "Aegis Retaliator",
-"scu": 74.0,
-"max": 32
-},
-{
-"name": "Aegis Retaliator Bomber",
-"scu": 74.0,
-"max": 32
-},
-{
-"name": "Retaliator Cargo Module - Bow",
-"scu": 38.0,
-"max": 32
-},
-{
-"name": "Retaliator Cargo Module - Stern",
-"scu": 36.0,
-"max": 32
-},
-{
-"name": "Argo SRV",
-"scu": 12.0,
-"max": 32
+"max": 1
 },
 {
 "name": "MISC Starfarer",
 "scu": 291.0,
-"max": 32
+"max": 24
 },
 {
 "name": "MISC Starfarer Gemini",
 "scu": 291.0,
-"max": 32
+"max": 24
 },
 {
 "name": "MISC Starlancer MAX",
@@ -582,38 +512,178 @@
 "max": 32
 },
 {
-"name": "Gatac Syulen",
+"name": "Origin 100i",
+"scu": 2.0,
+"max": 2
+},
+{
+"name": "Origin 125a",
+"scu": 2.0,
+"max": 2
+},
+{
+"name": "Origin 135c",
 "scu": 6.0,
+"max": 2
+},
+{
+"name": "Origin 300i",
+"scu": 8.0,
+"max": 4
+},
+{
+"name": "Origin 315p",
+"scu": 12.0,
+"max": 4
+},
+{
+"name": "Origin 325a",
+"scu": 4.0,
+"max": 4
+},
+{
+"name": "Origin 350r",
+"scu": 4.0,
+"max": 4
+},
+{
+"name": "Origin 400i",
+"scu": 42.0,
+"max": 24
+},
+{
+"name": "Origin 600i Executive Edition",
+"scu": 40.0,
 "max": 32
 },
 {
-"name": "RSI Ursa",
+"name": "Origin 600i Explorer",
+"scu": 44.0,
+"max": 2
+},
+{
+"name": "Origin 600i Touring",
+"scu": 20.0,
+"max": 2
+},
+{
+"name": "Origin 890 Jump",
+"scu": 388.0,
+"max": 32
+},
+{
+"name": "Origin G12",
 "scu": 2.0,
 "max": 32
 },
 {
-"name": "RSI Ursa Fortuna",
+"name": "Origin M80",
 "scu": 2.0,
+"max": 1
+},
+{
+"name": "RSI Apollo Medivac",
+"scu": 32.0,
 "max": 32
 },
 {
-"name": "Anvil Valkyrie",
-"scu": 90.0,
+"name": "RSI Apollo Triage",
+"scu": 32.0,
 "max": 32
 },
 {
-"name": "Anvil Valkyrie Liberator Edition",
-"scu": 30.0,
+"name": "RSI Arrastra",
+"scu": 576.0,
 "max": 32
 },
 {
-"name": "Aegis Vulcan",
-"scu": 12.0,
+"name": "RSI Aurora Mk I CL",
+"scu": 6.0,
+"max": 2
+},
+{
+"name": "RSI Aurora Mk I ES",
+"scu": 3.0,
+"max": 2
+},
+{
+"name": "RSI Aurora Mk I LN",
+"scu": 3.0,
+"max": 2
+},
+{
+"name": "RSI Aurora Mk I LX",
+"scu": 3.0,
+"max": 2
+},
+{
+"name": "RSI Aurora Mk I MR",
+"scu": 3.0,
+"max": 2
+},
+{
+"name": "RSI Aurora Mk I SE",
+"scu": 6.0,
+"max": 2
+},
+{
+"name": "RSI Constellation Mk IV Andromeda",
+"scu": 96.0,
 "max": 32
 },
 {
-"name": "Drake Vulture",
-"scu": 12.0,
+"name": "RSI Constellation Mk IV Aquila",
+"scu": 96.0,
+"max": 32
+},
+{
+"name": "RSI Constellation Mk IV Phoenix",
+"scu": 80.0,
+"max": 32
+},
+{
+"name": "RSI Constellation Mk IV Phoenix Emerald",
+"scu": 80.0,
+"max": 32
+},
+{
+"name": "RSI Constellation Mk IV Taurus",
+"scu": 174.0,
+"max": 32
+},
+{
+"name": "RSI Constellation Mk V Centaurus",
+"scu": 240.0,
+"max": 32
+},
+{
+"name": "RSI Galaxy",
+"scu": 468.0,
+"max": 32
+},
+{
+"name": "RSI Hermes",
+"scu": 288.0,
+"max": 32
+},
+{
+"name": "RSI Orion",
+"scu": 384.0,
+"max": 32
+},
+{
+"name": "RSI Perseus",
+"scu": 96.0,
+"max": 32
+},
+{
+"name": "RSI Polaris",
+"scu": 576.0,
+"max": 32
+},
+{
+"name": "RSI Salvation",
+"scu": 6.0,
 "max": 32
 },
 {
@@ -624,12 +694,17 @@
 {
 "name": "RSI Zeus Mk II ES",
 "scu": 32.0,
-"max": 32
+"max": 16
 },
 {
 "name": "RSI Zeus Mk II MR",
 "scu": 16.0,
 "max": 32
+},
+{
+"name": "Tumbril Cyclone",
+"scu": 1.0,
+"max": 1
 }
 ]
 }
